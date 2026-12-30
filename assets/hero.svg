@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Meshack Kimaro (@passcode-ops)</title>
+  <desc id="heroDesc">Computer Networks student in Arusha, Tanzania. Networking, Linux, wireless, Zabbix and Ansible.</desc>
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="318" rx="26"/>
+    </clipPath>
+    <clipPath id="tickerClip">
+      <rect x="116" y="216" width="410" height="34"/>
+    </clipPath>
+    <clipPath id="nameClip">
+      <rect x="36" y="78" width="560" height="86"/>
+    </clipPath>
+    <radialGradient id="orbOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#f97316" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbWarm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb86b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffb86b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbDeep" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c2d12" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121214"/>
+      <stop offset="55%" stop-color="#0c0c0e"/>
+      <stop offset="100%" stop-color="#14110f"/>
+    </linearGradient>
+    <linearGradient id="nameShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7f7f5"/>
+      <stop offset="42%" stop-color="#f7f7f5"/>
+      <stop offset="50%" stop-color="#ffb067"/>
+      <stop offset="58%" stop-color="#f7f7f5"/>
+      <stop offset="100%" stop-color="#f7f7f5"/>
+    </linearGradient>
+    <linearGradient id="edgeGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f97316" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.05" fill="#ffffff" fill-opacity="0.10"/>
+    </pattern>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: Geist, Inter, "Segoe UI", Arial, sans-serif; }
+    .mono { font-family: "Geist Mono", "Roboto Mono", "DejaVu Sans Mono", monospace; }
+
+    .orbA { animation: driftA 14s ease-in-out infinite; }
+    .orbB { animation: driftB 18s ease-in-out infinite; }
+    .orbC { animation: driftC 16s ease-in-out infinite; }
+    .grid { animation: gridShimmer 7s ease-in-out infinite; }
+    .live { animation: livePulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .ring { animation: ringPulse 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+        .shine { animation: shineMove 5.5s ease-in-out infinite; }
+    .rule { animation: ruleDraw 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    .ticker { animation: ticker 12s cubic-bezier(.65,0,.35,1) infinite; }
+        .packetA { offset-path: path("M596 86 C 650 48, 710 46, 768 70"); animation: travel 3.6s linear infinite; }
+    .packetB { offset-path: path("M768 70 C 812 92, 836 128, 812 176"); animation: travel 4.2s linear infinite; animation-delay: -1.2s; }
+    .packetC { offset-path: path("M690 168 C 640 196, 628 236, 676 268"); animation: travel 4.8s linear infinite; animation-delay: -2s; }
+    .packetD { offset-path: path("M812 176 C 790 230, 742 262, 676 268"); animation: travel 4s linear infinite; animation-delay: -0.6s; }
+    .flowA { stroke-dasharray: 8 18; animation: dash 2.8s linear infinite; }
+    .flowB { stroke-dasharray: 6 16; animation: dash 3.4s linear infinite reverse; }
+    .node { animation: nodePulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .n2 { animation-delay: -0.6s; }
+    .n3 { animation-delay: -1.2s; }
+    .n4 { animation-delay: -1.8s; }
+    .chip1 { animation: floaty 5.2s ease-in-out infinite; }
+    .chip2 { animation: floaty 6s ease-in-out infinite; animation-delay: -1.4s; }
+    .chip3 { animation: floaty 5.6s ease-in-out infinite; animation-delay: -2.4s; }
+    .chip4 { animation: floaty 6.4s ease-in-out infinite; animation-delay: -3.2s; }
+    .star { animation: starSpin 18s linear infinite; transform-box: fill-box; transform-origin: center; }
+
+    @keyframes driftA {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-28px, 16px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(22px, -18px); }
+    }
+    @keyframes driftC {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-16px, -12px); }
+    }
+    @keyframes gridShimmer {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(0.82); }
+    }
+    @keyframes ringPulse {
+      0% { opacity: 0.7; transform: scale(0.7); }
+      100% { opacity: 0; transform: scale(2.3); }
+    }
+    @keyframes nameIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shineMove {
+      0% { transform: translateX(-180px); }
+      55%, 100% { transform: translateX(520px); }
+    }
+    @keyframes ruleDraw {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes ticker {
+      0%, 14% { transform: translateY(0); }
+      20%, 34% { transform: translateY(-40px); }
+      40%, 54% { transform: translateY(-80px); }
+      60%, 74% { transform: translateY(-120px); }
+      80%, 94% { transform: translateY(-160px); }
+      100% { transform: translateY(-200px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes travel {
+      from { offset-distance: 0%; opacity: 0; }
+      8% { opacity: 1; }
+      92% { opacity: 1; }
+      to { offset-distance: 100%; opacity: 0; }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -52; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes starSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orbA, .orbB, .orbC, .grid, .live, .ring, .name, .shine, .rule,
+      .ticker, .cursor, .packetA, .packetB, .packetC, .packetD,
+      .flowA, .flowB, .node, .chip1, .chip2, .chip3, .chip4, .star {
+        animation: none !important;
+      }
+      .packetA, .packetB, .packetC, .packetD { opacity: 0.9; }
+      .name { opacity: 1; transform: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="318" rx="26" fill="url(#cardBg)"/>
+
+    <g class="grid">
+      <rect x="0" y="0" width="900" height="320" fill="url(#dots)"/>
+    </g>
+
+    <g class="orbA">
+      <circle cx="760" cy="70" r="190" fill="url(#orbOrange)"/>
+    </g>
+    <g class="orbB">
+      <circle cx="120" cy="280" r="170" fill="url(#orbDeep)"/>
+    </g>
+    <g class="orbC">
+      <circle cx="430" cy="20" r="140" fill="url(#orbWarm)"/>
+    </g>
+
+    <!-- network topology -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M596 86 C 650 48, 710 46, 768 70" stroke="#f97316" stroke-opacity="0.28" stroke-width="1.4"/>
+      <path d="M768 70 C 812 92, 836 128, 812 176" stroke="#f97316" stroke-opacity="0.28" stroke-width="1.4"/>
+      <path d="M596 86 C 620 130, 646 150, 690 168" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.3"/>
+      <path d="M690 168 C 640 196, 628 236, 676 268" stroke="#f97316" stroke-opacity="0.26" stroke-width="1.4"/>
+      <path d="M812 176 C 790 230, 742 262, 676 268" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.3"/>
+      <path d="M768 70 C 742 112, 720 140, 690 168" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+      <path class="flowA" d="M596 86 C 650 48, 710 46, 768 70" stroke="#ffb067" stroke-opacity="0.85" stroke-width="1.6"/>
+      <path class="flowB" d="M812 176 C 790 230, 742 262, 676 268" stroke="#f97316" stroke-opacity="0.7" stroke-width="1.5"/>
+    </g>
+
+    <g filter="url(#softGlow)">
+      <circle class="packetA" r="3.4" fill="#ffd7a8"/>
+      <circle class="packetB" r="3.2" fill="#f97316"/>
+      <circle class="packetC" r="3.2" fill="#ffb067"/>
+      <circle class="packetD" r="3" fill="#fff1e4"/>
+    </g>
+
+    <g>
+      <circle class="node" cx="596" cy="86" r="5.5" fill="#0c0c0e" stroke="#ffb067" stroke-width="1.8"/>
+      <circle class="node n2" cx="768" cy="70" r="6.5" fill="#f97316"/>
+      <circle class="node n3" cx="690" cy="168" r="5.5" fill="#0c0c0e" stroke="#f4f4f5" stroke-opacity="0.8" stroke-width="1.6"/>
+      <circle class="node n4" cx="812" cy="176" r="5.5" fill="#0c0c0e" stroke="#ffb067" stroke-width="1.8"/>
+      <circle class="node n2" cx="676" cy="268" r="5" fill="#f97316" fill-opacity="0.9"/>
+    </g>
+
+    <!-- small prompt-motion asterisk motif -->
+    <g class="star" opacity="0.9">
+      <g transform="translate(846 46)" stroke="#f97316" stroke-width="1.6" stroke-linecap="round">
+        <line x1="0" y1="-9" x2="0" y2="9"/>
+        <line x1="-9" y1="0" x2="9" y2="0"/>
+        <line x1="-6.4" y1="-6.4" x2="6.4" y2="6.4"/>
+        <line x1="-6.4" y1="6.4" x2="6.4" y2="-6.4"/>
+      </g>
+    </g>
+
+    <!-- status pill -->
+    <g>
+      <rect x="42" y="28" width="292" height="30" rx="15" fill="#f97316" fill-opacity="0.10" stroke="#f97316" stroke-opacity="0.45"/>
+      <circle class="ring" cx="60" cy="43" r="4.2" fill="#f97316"/>
+      <circle class="live" cx="60" cy="43" r="3.6" fill="#fb923c"/>
+      <text class="mono" x="74" y="47.5" fill="#ffd7a8" font-size="11.5" letter-spacing="0.8">ARUSHA, TANZANIA  ·  NETWORKING &amp; NOC</text>
+    </g>
+
+    <!-- name -->
+    <g class="name">
+      <text class="sans" x="42" y="146" fill="#f7f7f5" font-size="62" font-weight="650" letter-spacing="-2.2">Meshack Kimaro</text>
+    </g>
+
+    <text class="mono" x="44" y="182" fill="#a1a1aa" font-size="16" letter-spacing="0.4">@passcode-ops</text>
+
+    <rect x="44" y="198" width="118" height="2.5" rx="1.2" fill="#f97316" style="transform-origin: 44px 198px"/>
+
+    <!-- role ticker -->
+    <text class="sans" x="44" y="240" fill="#d4d4d8" font-size="18" font-weight="500">Focus</text>
+    <rect x="108" y="222" width="1.5" height="24" rx="1" fill="#3f3f46"/>
+    <g clip-path="url(#tickerClip)">
+      <g class="ticker">
+        <text class="sans" x="122" y="241" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">CCNA networking</text>
+        <text class="sans" x="122" y="281" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">Ubuntu Server &amp; Rocky Linux</text>
+        <text class="sans" x="122" y="321" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">Wireless networking</text>
+        <text class="sans" x="122" y="361" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">Zabbix monitoring</text>
+        <text class="sans" x="122" y="401" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">Ansible &amp; Bash</text>
+        <text class="sans" x="122" y="441" fill="#fb923c" font-size="22" font-weight="650" letter-spacing="-0.3">CCNA networking</text>
+      </g>
+    </g>
+
+    <!-- telemetry chips -->
+    <g class="chip1">
+      <rect x="548" y="28" width="128" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle cx="564" cy="42" r="3" fill="#f97316"/>
+      <text class="mono" x="574" y="46.5" fill="#f4f4f5" font-size="12">VLANs · OSPF</text>
+    </g>
+    <g class="chip2">
+      <rect x="736" y="108" width="132" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle cx="752" cy="122" r="3" fill="#34d399"/>
+      <text class="mono" x="762" y="126.5" fill="#f4f4f5" font-size="12">Ubuntu · Rocky</text>
+    </g>
+    <g class="chip3">
+      <rect x="548" y="214" width="146" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle cx="564" cy="228" r="3" fill="#f97316"/>
+      <text class="mono" x="574" y="232.5" fill="#f4f4f5" font-size="12">Zabbix · Grafana</text>
+    </g>
+    <g class="chip4">
+      <rect x="716" y="276" width="140" height="28" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle cx="732" cy="290" r="3" fill="#fb923c"/>
+      <text class="mono" x="742" y="294.5" fill="#f4f4f5" font-size="12">Ansible · Bash</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="318" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <rect x="1" y="1" width="898" height="318" rx="26" fill="none" stroke="#f97316" stroke-opacity="0.22"/>
+  <rect x="250" y="1.5" width="400" height="1.5" fill="url(#edgeGlow)" opacity="0.8"/>
+</svg>

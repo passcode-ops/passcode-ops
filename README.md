@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=240&section=header&text=Meshack%20Kimaro&fontSize=52&fontColor=ffffff&animation=none&textAlignY=40&desc=Networking%20%7C%20Linux%20%7C%20NOC%20Monitoring&descAlignY=62&descSize=18" width="100%" alt="Meshack Kimaro banner" />
-
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Computer+Networks+Student+at+IAA;Studying+CCNA;Networking+%7C+Linux+%7C+NOC+Monitoring;Growing+into+Cloud+%26+DevOps" alt="Typing intro" /></a>
+<img src="./assets/hero.svg" width="100%" alt="Meshack Kimaro — @passcode-ops — Arusha, Tanzania · Networking &amp; NOC" />
 
 </div>
+
 
 ## 👋 About me
 
