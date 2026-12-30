@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" role="img" aria-label="Tech stack 16 tools">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .hdr { font-family: 'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 14px; font-weight: 700; fill: #f0f6fc; }
+    .cmd { font-family: 'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; fill: #8b949e; }
+    .lbl { font-family: 'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11.5px; font-weight: 600; fill: #f0f6fc; }
+    .tile { opacity: 0; animation: dropIn 0.4s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes dropIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) { .px, .ltr, .intro, .sub, .loc-dot, .row, .tile, .sq, .card, .pulse, .cursor { animation: none !important; opacity: 1 !important; transform: none !important; } }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="839" height="355" rx="12"/>
+  <rect x="24" y="22" width="10" height="10" rx="2" fill="#ef4444"/>
+  <text class="hdr" x="42" y="32">stack</text>
+  <text class="cmd" x="98" y="32">ls ~/stack | wc -l</text>
+  <text class="cmd" x="814" y="32" text-anchor="end">16</text>
+  <line x1="24" y1="46" x2="816" y2="46" stroke="#21262d" stroke-width="1"/>
+  
+  <g class="tile" style="animation-delay:0.08s">
+    <rect x="24" y="62" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="38.4" y="94.0" width="3.2" height="8" rx="1.5" fill="#049fd9"/><rect x="44.4" y="89.0" width="3.2" height="13" rx="1.5" fill="#049fd9"/><rect x="50.4" y="85.0" width="3.2" height="17" rx="1.5" fill="#049fd9"/><rect x="56.4" y="89.0" width="3.2" height="13" rx="1.5" fill="#049fd9"/><rect x="62.4" y="94.0" width="3.2" height="8" rx="1.5" fill="#049fd9"/>
+    <text x="76" y="97" class="lbl">Cisco IOS / CCNA</text>
+  </g>
+  <g class="tile" style="animation-delay:0.12s">
+    <rect x="225" y="62" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <line x1="243" y1="87.0" x2="263" y2="87.0" stroke="#ef4444" stroke-width="2"/><line x1="243" y1="99.0" x2="263" y2="99.0" stroke="#ef4444" stroke-width="2"/><line x1="253" y1="87.0" x2="253" y2="99.0" stroke="#f0f6fc" stroke-width="1.8"/><circle cx="243" cy="87.0" r="3.5" fill="#ef4444"/><circle cx="263" cy="87.0" r="3.5" fill="#ef4444"/><circle cx="243" cy="99.0" r="3.5" fill="#38bdf8"/><circle cx="263" cy="99.0" r="3.5" fill="#38bdf8"/>
+    <text x="277" y="97" class="lbl">VLANs &amp; Routing</text>
+  </g>
+  <g class="tile" style="animation-delay:0.17s">
+    <rect x="426" y="62" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <path d="M 441 90.0 A 18 18 0 0 1 467 90.0" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/><path d="M 445.5 95.0 A 12 12 0 0 1 462.5 95.0" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/><circle cx="454" cy="101.0" r="3" fill="#ef4444"/>
+    <text x="478" y="97" class="lbl">Wireless</text>
+  </g>
+  <g class="tile" style="animation-delay:0.22s">
+    <rect x="627" y="62" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="655" cy="93.0" r="11" fill="none" stroke="#e95420" stroke-width="2.6"/><circle cx="644" cy="93.0" r="3.2" fill="#e95420"/><circle cx="661" cy="83.5" r="3.2" fill="#e95420"/><circle cx="661" cy="102.5" r="3.2" fill="#e95420"/>
+    <text x="679" y="97" class="lbl">Ubuntu Linux</text>
+  </g>
+  <g class="tile" style="animation-delay:0.26s">
+    <rect x="24" y="136" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="52" cy="167.0" r="12.5" fill="#10b981"/><path d="M 44 173.0 L 51 162.0 L 55 168.0 L 58 164.0 L 61 173.0 Z" fill="#ffffff"/>
+    <text x="76" y="171" class="lbl">Rocky Linux</text>
+  </g>
+  <g class="tile" style="animation-delay:0.30s">
+    <rect x="225" y="136" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="240" y="157.0" width="26" height="20" rx="4" fill="#293138" stroke="#4eaa25" stroke-width="1.8"/><path d="M 246 163.0 L 251 167.0 L 246 171.0" fill="none" stroke="#4eaa25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="254" y1="171.0" x2="261" y2="171.0" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <text x="277" y="171" class="lbl">Bash</text>
+  </g>
+  <g class="tile" style="animation-delay:0.35s">
+    <rect x="426" y="136" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="454" cy="167.0" r="12.5" fill="#ee0000"/><path d="M 454 159.5 L 460.5 174.0 L 457.8 174.0 L 452.2 165.0 L 449.2 174.0 L 447 174.0 Z" fill="#ffffff"/>
+    <text x="478" y="171" class="lbl">Ansible</text>
+  </g>
+  <g class="tile" style="animation-delay:0.40s">
+    <rect x="627" y="136" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="643" y="155.0" width="24" height="24" rx="4" fill="#d40000"/><path d="M 649 161.0 L 661 161.0 L 649 173.0 L 661 173.0" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="679" y="171" class="lbl">Zabbix</text>
+  </g>
+  <g class="tile" style="animation-delay:0.44s">
+    <rect x="24" y="210" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="52" cy="241.0" r="12" fill="none" stroke="#e6522c" stroke-width="2.2"/><path d="M 52 234.0 C 57 239.0, 57 244.0, 52 246.0 C 47 244.0, 47 239.0, 52 234.0 Z" fill="#e6522c"/><line x1="46" y1="249.0" x2="58" y2="249.0" stroke="#e6522c" stroke-width="2" stroke-linecap="round"/>
+    <text x="76" y="245" class="lbl">Prometheus</text>
+  </g>
+  <g class="tile" style="animation-delay:0.48s">
+    <rect x="225" y="210" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="253" cy="241.0" r="11" fill="none" stroke="#f46800" stroke-width="2.4" stroke-dasharray="14 5"/><circle cx="253" cy="241.0" r="5.5" fill="none" stroke="#f9a825" stroke-width="2.2"/><circle cx="253" cy="241.0" r="2.2" fill="#f46800"/>
+    <text x="277" y="245" class="lbl">Grafana</text>
+  </g>
+  <g class="tile" style="animation-delay:0.53s">
+    <rect x="426" y="210" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="454" cy="241.0" r="11" fill="none" stroke="#60a5fa" stroke-width="1.8"/><ellipse cx="454" cy="241.0" rx="5" ry="11" fill="none" stroke="#60a5fa" stroke-width="1.5"/><line x1="443" y1="241.0" x2="465" y2="241.0" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="478" y="245" class="lbl">BIND9 &amp; DHCP</text>
+  </g>
+  <g class="tile" style="animation-delay:0.57s">
+    <rect x="627" y="210" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <polygon points="655,229.0 666,235.0 666,247.0 655,253.0 644,247.0 644,235.0" fill="#009639"/><path d="M 650.5 246.0 L 650.5 236.0 L 659.5 246.0 L 659.5 236.0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="679" y="245" class="lbl">Nginx &amp; Samba</text>
+  </g>
+  <g class="tile" style="animation-delay:0.62s">
+    <rect x="24" y="284" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <path d="M 41 323.0 L 46 323.0 C 47 312.0, 53 306.0, 60 305.0 C 56 313.0, 57 319.0, 59 323.0 L 63 323.0" fill="none" stroke="#1679a7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="76" y="319" class="lbl">Wireshark</text>
+  </g>
+  <g class="tile" style="animation-delay:0.66s">
+    <rect x="225" y="284" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <path d="M 245 309.0 C 245 319.0, 255 325.0, 261 323.0 L 263 319.0 L 258 317.0 L 256 319.0 C 252 318.0, 250 315.0, 249 312.0 L 251 310.0 L 249 305.0 Z" fill="#a855f7"/><path d="M 256 306.0 A 8 8 0 0 1 263 313.0" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round"/>
+    <text x="277" y="319" class="lbl">VoIP</text>
+  </g>
+  <g class="tile" style="animation-delay:0.71s">
+    <rect x="426" y="284" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <path d="M 454 303.0 L 464 308.0 L 464 316.0 C 464 322.0, 459 326.0, 454 328.0 C 449 326.0, 444 322.0, 444 316.0 L 444 308.0 Z" fill="none" stroke="#ef4444" stroke-width="2.2"/><path d="M 450 316.0 L 453 319.0 L 459 312.0" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="478" y="319" class="lbl">Network Security</text>
+  </g>
+  <g class="tile" style="animation-delay:0.75s">
+    <rect x="627" y="284" width="189" height="62" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="644" y="307.0" width="13" height="13" rx="2.5" fill="none" stroke="#f97316" stroke-width="2.2"/><rect x="653" y="312.0" width="13" height="13" rx="2.5" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+    <text x="679" y="319" class="lbl">VMware &amp; Git</text>
+  </g>
+</svg>
